@@ -1,1 +1,2 @@
-Welcome to the discipline wiki!
+
+# What is discipline?
